@@ -20,3 +20,15 @@ Eclient can help any of those people who has a company or who can handle a proje
 - **It can generate report** of the entire project as well as the module.
 
 - **It is free** for all 👍 
+
+## Our team
+
+We have a team called ****EVERSOFT****. And in this project, 4 of we are going to work.
+
+- **Pradip Dhakal(Me)** => Pradip dhakal has the main role in **coding** and sub role on **designing/testing/documentation**.
+
+- **Pradeep Poudel** => Pradeep Poudel has the main role in **documentation** and sub role on **designing/coding**.
+
+- **Prabhu Gurung** => Prabhu Gurung has the main role in**designing** and sub role on **testing**. 
+
+- **Oscar Garbuja** => Oscar Garbuja has the main role in **testing** and sub role on **documentation**.
