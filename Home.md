@@ -6,7 +6,7 @@ In this Post, I'm gonna tell you the basic introduction about Me, My-Team and th
 
 ## What is EClient?
 
-- EClient is the CLIENT MANAGEMENT TOOL (A web application) build in **PHP** as a back-end **HTML/CSS/JS** as a front-end.
+- EClient is the CLIENT MANAGEMENT TOOL (A web application) build in **PHP** as a back-end, **HTML/CSS/JS** as a front-end and **Mysql** for database.
 Eclient can help any of those people who has a company or who can handle a project. It can help people to gather information from a client before doing any type of project(project will be app /website or software development). It helps to take actual functional/non-functional as well as design information from a client, which makes easy for a company to do a project. It can also help project teacher to track their student projects.
 
 ## Features
